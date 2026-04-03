@@ -1,0 +1,970 @@
+{
+  "version": 1775138082812,
+  "assets": {
+    "assets/AIServiceManager-BK7AO79B.js": {
+      "size": 35316,
+      "hash": "35316-1775138082441",
+      "type": "script",
+      "critical": false
+    },
+    "assets/AIServiceManager-BK7AO79B.js.gz": {
+      "size": 11034,
+      "hash": "11034-1775138082726",
+      "type": "other",
+      "critical": false
+    },
+    "assets/ATSChecker-C6jmO2fw.js": {
+      "size": 134628,
+      "hash": "134628-1775138082439",
+      "type": "script",
+      "critical": false
+    },
+    "assets/ATSChecker-C6jmO2fw.js.gz": {
+      "size": 36944,
+      "hash": "36944-1775138082728",
+      "type": "other",
+      "critical": false
+    },
+    "assets/ATSScoreDisplay-CGdrxEf3.js": {
+      "size": 16901,
+      "hash": "16901-1775138082441",
+      "type": "script",
+      "critical": false
+    },
+    "assets/ATSScoreDisplay-CGdrxEf3.js.gz": {
+      "size": 3948,
+      "hash": "3948-1775138082729",
+      "type": "other",
+      "critical": false
+    },
+    "assets/AnalyticsPage-SsDv3oZh.js": {
+      "size": 9201,
+      "hash": "9201-1775138082439",
+      "type": "script",
+      "critical": false
+    },
+    "assets/AnalyticsPage-SsDv3oZh.js.gz": {
+      "size": 2719,
+      "hash": "2719-1775138082729",
+      "type": "other",
+      "critical": false
+    },
+    "assets/ApiKeyPage-BeOY94cC.js": {
+      "size": 7894,
+      "hash": "7894-1775138082440",
+      "type": "script",
+      "critical": false
+    },
+    "assets/ApiKeyPage-BeOY94cC.js.gz": {
+      "size": 2829,
+      "hash": "2829-1775138082729",
+      "type": "other",
+      "critical": false
+    },
+    "assets/BarChart-BhYHw1S9.js": {
+      "size": 381570,
+      "hash": "381570-1775138082440",
+      "type": "script",
+      "critical": false
+    },
+    "assets/BarChart-BhYHw1S9.js.gz": {
+      "size": 103984,
+      "hash": "103984-1775138082736",
+      "type": "other",
+      "critical": false
+    },
+    "assets/CareerAnalyzer-C4-OcksT.js": {
+      "size": 18101,
+      "hash": "18101-1775138082440",
+      "type": "script",
+      "critical": false
+    },
+    "assets/CareerAnalyzer-C4-OcksT.js.gz": {
+      "size": 5719,
+      "hash": "5719-1775138082736",
+      "type": "other",
+      "critical": false
+    },
+    "assets/CareerPage-BZV40eAE.css": {
+      "size": 15851,
+      "hash": "15851-1775138082439",
+      "type": "stylesheet",
+      "critical": false
+    },
+    "assets/CareerPage-BZV40eAE.css.gz": {
+      "size": 2646,
+      "hash": "2646-1775138082737",
+      "type": "other",
+      "critical": false
+    },
+    "assets/CareerPage-tEXDe-DU.js": {
+      "size": 252846,
+      "hash": "252846-1775138082440",
+      "type": "script",
+      "critical": false
+    },
+    "assets/CareerPage-tEXDe-DU.js.gz": {
+      "size": 73756,
+      "hash": "73756-1775138082742",
+      "type": "other",
+      "critical": false
+    },
+    "assets/CartesianGrid-husf3EHg.js": {
+      "size": 6781,
+      "hash": "6781-1775138082440",
+      "type": "script",
+      "critical": false
+    },
+    "assets/CartesianGrid-husf3EHg.js.gz": {
+      "size": 2369,
+      "hash": "2369-1775138082742",
+      "type": "other",
+      "critical": false
+    },
+    "assets/Combination-rc_6Qhl4.js": {
+      "size": 17040,
+      "hash": "17040-1775138082441",
+      "type": "script",
+      "critical": false
+    },
+    "assets/Combination-rc_6Qhl4.js.gz": {
+      "size": 6526,
+      "hash": "6526-1775138082742",
+      "type": "other",
+      "critical": false
+    },
+    "assets/FileUpload-B126oAsh.js": {
+      "size": 6092,
+      "hash": "6092-1775138082441",
+      "type": "script",
+      "critical": false
+    },
+    "assets/FileUpload-B126oAsh.js.gz": {
+      "size": 2261,
+      "hash": "2261-1775138082743",
+      "type": "other",
+      "critical": false
+    },
+    "assets/GeminiService-B5D9s-i7.js": {
+      "size": 42490,
+      "hash": "42490-1775138082441",
+      "type": "script",
+      "critical": false
+    },
+    "assets/GeminiService-B5D9s-i7.js.gz": {
+      "size": 10155,
+      "hash": "10155-1775138082743",
+      "type": "other",
+      "critical": false
+    },
+    "assets/Index-C0RIszCn.js": {
+      "size": 59135,
+      "hash": "59135-1775138082439",
+      "type": "script",
+      "critical": false
+    },
+    "assets/Index-C0RIszCn.js.gz": {
+      "size": 15458,
+      "hash": "15458-1775138082744",
+      "type": "other",
+      "critical": false
+    },
+    "assets/InterviewPrepPage-BhnPVDEk.js": {
+      "size": 60398,
+      "hash": "60398-1775138082440",
+      "type": "script",
+      "critical": false
+    },
+    "assets/InterviewPrepPage-BhnPVDEk.js.gz": {
+      "size": 15839,
+      "hash": "15839-1775138082745",
+      "type": "other",
+      "critical": false
+    },
+    "assets/InterviewSessionManager-BXZVEVnD.js": {
+      "size": 56408,
+      "hash": "56408-1775138082440",
+      "type": "script",
+      "critical": false
+    },
+    "assets/InterviewSessionManager-BXZVEVnD.js.gz": {
+      "size": 15707,
+      "hash": "15707-1775138082746",
+      "type": "other",
+      "critical": false
+    },
+    "assets/JobAnalysisPage-XKIOfskP.js": {
+      "size": 37121,
+      "hash": "37121-1775138082439",
+      "type": "script",
+      "critical": false
+    },
+    "assets/JobAnalysisPage-XKIOfskP.js.gz": {
+      "size": 11415,
+      "hash": "11415-1775138082747",
+      "type": "other",
+      "critical": false
+    },
+    "assets/JobDescriptionPage-gqwaLPiW.js": {
+      "size": 8996,
+      "hash": "8996-1775138082439",
+      "type": "script",
+      "critical": false
+    },
+    "assets/JobDescriptionPage-gqwaLPiW.js.gz": {
+      "size": 3068,
+      "hash": "3068-1775138082747",
+      "type": "other",
+      "critical": false
+    },
+    "assets/Layout-C4kMPZu3.js": {
+      "size": 5871,
+      "hash": "5871-1775138082441",
+      "type": "script",
+      "critical": false
+    },
+    "assets/Layout-C4kMPZu3.js.gz": {
+      "size": 2084,
+      "hash": "2084-1775138082747",
+      "type": "other",
+      "critical": false
+    },
+    "assets/NotFound-nj4ECRMc.js": {
+      "size": 1541,
+      "hash": "1541-1775138082440",
+      "type": "script",
+      "critical": false
+    },
+    "assets/NotFound-nj4ECRMc.js.gz": {
+      "size": 750,
+      "hash": "750-1775138082747",
+      "type": "other",
+      "critical": false
+    },
+    "assets/PieChart-dzMjtpsX.js": {
+      "size": 11602,
+      "hash": "11602-1775138082439",
+      "type": "script",
+      "critical": false
+    },
+    "assets/PieChart-dzMjtpsX.js.gz": {
+      "size": 4282,
+      "hash": "4282-1775138082748",
+      "type": "other",
+      "critical": false
+    },
+    "assets/ReportPage-CHoffY1J.js": {
+      "size": 145759,
+      "hash": "145759-1775138082439",
+      "type": "script",
+      "critical": false
+    },
+    "assets/ReportPage-CHoffY1J.js.gz": {
+      "size": 44478,
+      "hash": "44478-1775138082750",
+      "type": "other",
+      "critical": false
+    },
+    "assets/ResumePage-BVI351G_.js": {
+      "size": 5252,
+      "hash": "5252-1775138082439",
+      "type": "script",
+      "critical": false
+    },
+    "assets/ResumePage-BVI351G_.js.gz": {
+      "size": 2099,
+      "hash": "2099-1775138082751",
+      "type": "other",
+      "critical": false
+    },
+    "assets/SmartJobFinder-C0HirScd.js": {
+      "size": 11505,
+      "hash": "11505-1775138082439",
+      "type": "script",
+      "critical": false
+    },
+    "assets/SmartJobFinder-C0HirScd.js.gz": {
+      "size": 3467,
+      "hash": "3467-1775138082751",
+      "type": "other",
+      "critical": false
+    },
+    "assets/StepWizard-BgUkUvtB.js": {
+      "size": 3405,
+      "hash": "3405-1775138082439",
+      "type": "script",
+      "critical": false
+    },
+    "assets/StepWizard-BgUkUvtB.js.gz": {
+      "size": 1319,
+      "hash": "1319-1775138082751",
+      "type": "other",
+      "critical": false
+    },
+    "assets/TemplatesPage-CoQjsIzH.js": {
+      "size": 724664,
+      "hash": "724664-1775138082441",
+      "type": "script",
+      "critical": false
+    },
+    "assets/TemplatesPage-CoQjsIzH.js.gz": {
+      "size": 203535,
+      "hash": "203535-1775138082768",
+      "type": "other",
+      "critical": false
+    },
+    "assets/ThemeToggle-Cxf-NgEQ.js": {
+      "size": 24237,
+      "hash": "24237-1775138082440",
+      "type": "script",
+      "critical": false
+    },
+    "assets/ThemeToggle-Cxf-NgEQ.js.gz": {
+      "size": 7034,
+      "hash": "7034-1775138082769",
+      "type": "other",
+      "critical": false
+    },
+    "assets/alert-CyCSkXHL.js": {
+      "size": 905,
+      "hash": "905-1775138082441",
+      "type": "script",
+      "critical": false
+    },
+    "assets/alert-CyCSkXHL.js.gz": {
+      "size": 464,
+      "hash": "464-1775138082769",
+      "type": "other",
+      "critical": false
+    },
+    "assets/analyticsStorage-_Xs4VJT_.js": {
+      "size": 1608,
+      "hash": "1608-1775138082441",
+      "type": "script",
+      "critical": false
+    },
+    "assets/analyticsStorage-_Xs4VJT_.js.gz": {
+      "size": 613,
+      "hash": "613-1775138082769",
+      "type": "other",
+      "critical": false
+    },
+    "assets/analyzeResume-BxHlLUBc.js": {
+      "size": 189842,
+      "hash": "189842-1775138082441",
+      "type": "script",
+      "critical": false
+    },
+    "assets/analyzeResume-BxHlLUBc.js.gz": {
+      "size": 51384,
+      "hash": "51384-1775138082772",
+      "type": "other",
+      "critical": false
+    },
+    "assets/arrow-left-CaIlKtud.js": {
+      "size": 333,
+      "hash": "333-1775138082440",
+      "type": "script",
+      "critical": false
+    },
+    "assets/arrow-left-CaIlKtud.js.gz": {
+      "size": 264,
+      "hash": "264-1775138082772",
+      "type": "other",
+      "critical": false
+    },
+    "assets/arrow-right-hWI1_Bbi.js": {
+      "size": 333,
+      "hash": "333-1775138082440",
+      "type": "script",
+      "critical": false
+    },
+    "assets/arrow-right-hWI1_Bbi.js.gz": {
+      "size": 265,
+      "hash": "265-1775138082772",
+      "type": "other",
+      "critical": false
+    },
+    "assets/badge-Bc1Opl3z.js": {
+      "size": 1056,
+      "hash": "1056-1775138082441",
+      "type": "script",
+      "critical": false
+    },
+    "assets/badge-Bc1Opl3z.js.gz": {
+      "size": 548,
+      "hash": "548-1775138082772",
+      "type": "other",
+      "critical": false
+    },
+    "assets/book-open-CHhuEHRA.js": {
+      "size": 447,
+      "hash": "447-1775138082440",
+      "type": "script",
+      "critical": false
+    },
+    "assets/book-open-CHhuEHRA.js.gz": {
+      "size": 308,
+      "hash": "308-1775138082773",
+      "type": "other",
+      "critical": false
+    },
+    "assets/brain-2VT_flB9.js": {
+      "size": 903,
+      "hash": "903-1775138082439",
+      "type": "script",
+      "critical": false
+    },
+    "assets/brain-2VT_flB9.js.gz": {
+      "size": 462,
+      "hash": "462-1775138082773",
+      "type": "other",
+      "critical": false
+    },
+    "assets/briefcase-DkjXa3Bt.js": {
+      "size": 389,
+      "hash": "389-1775138082440",
+      "type": "script",
+      "critical": false
+    },
+    "assets/briefcase-DkjXa3Bt.js.gz": {
+      "size": 297,
+      "hash": "297-1775138082773",
+      "type": "other",
+      "critical": false
+    },
+    "assets/calendar-BpTbMAcy.js": {
+      "size": 426,
+      "hash": "426-1775138082440",
+      "type": "script",
+      "critical": false
+    },
+    "assets/calendar-BpTbMAcy.js.gz": {
+      "size": 304,
+      "hash": "304-1775138082773",
+      "type": "other",
+      "critical": false
+    },
+    "assets/chart-column-CZEL8o3s.js": {
+      "size": 419,
+      "hash": "419-1775138082440",
+      "type": "script",
+      "critical": false
+    },
+    "assets/chart-column-CZEL8o3s.js.gz": {
+      "size": 295,
+      "hash": "295-1775138082773",
+      "type": "other",
+      "critical": false
+    },
+    "assets/chevron-down-BoHubvzT.js": {
+      "size": 296,
+      "hash": "296-1775138082440",
+      "type": "script",
+      "critical": false
+    },
+    "assets/chevron-down-BoHubvzT.js.gz": {
+      "size": 244,
+      "hash": "244-1775138082773",
+      "type": "other",
+      "critical": false
+    },
+    "assets/circle-alert-x_j4-INH.js": {
+      "size": 418,
+      "hash": "418-1775138082441",
+      "type": "script",
+      "critical": false
+    },
+    "assets/circle-alert-x_j4-INH.js.gz": {
+      "size": 291,
+      "hash": "291-1775138082773",
+      "type": "other",
+      "critical": false
+    },
+    "assets/circle-check-big-DH0vmnKB.js": {
+      "size": 356,
+      "hash": "356-1775138082441",
+      "type": "script",
+      "critical": false
+    },
+    "assets/circle-check-big-DH0vmnKB.js.gz": {
+      "size": 280,
+      "hash": "280-1775138082773",
+      "type": "other",
+      "critical": false
+    },
+    "assets/clock-5mGCgyBP.js": {
+      "size": 347,
+      "hash": "347-1775138082440",
+      "type": "script",
+      "critical": false
+    },
+    "assets/clock-5mGCgyBP.js.gz": {
+      "size": 270,
+      "hash": "270-1775138082773",
+      "type": "other",
+      "critical": false
+    },
+    "assets/dialog-Dj1LwWtl.js": {
+      "size": 7278,
+      "hash": "7278-1775138082440",
+      "type": "script",
+      "critical": false
+    },
+    "assets/dialog-Dj1LwWtl.js.gz": {
+      "size": 2674,
+      "hash": "2674-1775138082774",
+      "type": "other",
+      "critical": false
+    },
+    "assets/download-CVr6gB37.js": {
+      "size": 431,
+      "hash": "431-1775138082440",
+      "type": "script",
+      "critical": false
+    },
+    "assets/download-CVr6gB37.js.gz": {
+      "size": 322,
+      "hash": "322-1775138082774",
+      "type": "other",
+      "critical": false
+    },
+    "assets/external-link-Cbcuup20.js": {
+      "size": 419,
+      "hash": "419-1775138082440",
+      "type": "script",
+      "critical": false
+    },
+    "assets/external-link-Cbcuup20.js.gz": {
+      "size": 300,
+      "hash": "300-1775138082774",
+      "type": "other",
+      "critical": false
+    },
+    "assets/eye-Bbz6S0mb.js": {
+      "size": 420,
+      "hash": "420-1775138082440",
+      "type": "script",
+      "critical": false
+    },
+    "assets/eye-Bbz6S0mb.js.gz": {
+      "size": 301,
+      "hash": "301-1775138082774",
+      "type": "other",
+      "critical": false
+    },
+    "assets/file-text-D6GX_DQ8.js": {
+      "size": 501,
+      "hash": "501-1775138082441",
+      "type": "script",
+      "critical": false
+    },
+    "assets/file-text-D6GX_DQ8.js.gz": {
+      "size": 317,
+      "hash": "317-1775138082774",
+      "type": "other",
+      "critical": false
+    },
+    "assets/fileParser-DLy3I-mI.js": {
+      "size": 330337,
+      "hash": "330337-1775138082440",
+      "type": "script",
+      "critical": false
+    },
+    "assets/fileParser-DLy3I-mI.js.gz": {
+      "size": 96968,
+      "hash": "96968-1775138082782",
+      "type": "other",
+      "critical": false
+    },
+    "assets/filter-CRkZgVcM.js": {
+      "size": 330,
+      "hash": "330-1775138082440",
+      "type": "script",
+      "critical": false
+    },
+    "assets/filter-CRkZgVcM.js.gz": {
+      "size": 262,
+      "hash": "262-1775138082782",
+      "type": "other",
+      "critical": false
+    },
+    "assets/globe-D7LPuOIr.js": {
+      "size": 411,
+      "hash": "411-1775138082439",
+      "type": "script",
+      "critical": false
+    },
+    "assets/globe-D7LPuOIr.js.gz": {
+      "size": 294,
+      "hash": "294-1775138082782",
+      "type": "other",
+      "critical": false
+    },
+    "assets/index-B3UsukaD.js": {
+      "size": 2405,
+      "hash": "2405-1775138082440",
+      "type": "script",
+      "critical": true
+    },
+    "assets/index-B3UsukaD.js.gz": {
+      "size": 1152,
+      "hash": "1152-1775138082782",
+      "type": "other",
+      "critical": true
+    },
+    "assets/index-B8ss9CX0.js": {
+      "size": 309049,
+      "hash": "309049-1775138082440",
+      "type": "script",
+      "critical": true
+    },
+    "assets/index-B8ss9CX0.js.gz": {
+      "size": 99885,
+      "hash": "99885-1775138082789",
+      "type": "other",
+      "critical": true
+    },
+    "assets/index-BAOQTWXW.js": {
+      "size": 3486,
+      "hash": "3486-1775138082441",
+      "type": "script",
+      "critical": true
+    },
+    "assets/index-BAOQTWXW.js.gz": {
+      "size": 1580,
+      "hash": "1580-1775138082789",
+      "type": "other",
+      "critical": true
+    },
+    "assets/index-BdQq_4o_.js": {
+      "size": 64,
+      "hash": "64-1775138082440",
+      "type": "script",
+      "critical": true
+    },
+    "assets/index-D5WIpEkH.js": {
+      "size": 12491,
+      "hash": "12491-1775138082441",
+      "type": "script",
+      "critical": true
+    },
+    "assets/index-D5WIpEkH.js.gz": {
+      "size": 4444,
+      "hash": "4444-1775138082789",
+      "type": "other",
+      "critical": true
+    },
+    "assets/index-DJo14jkE.css": {
+      "size": 117810,
+      "hash": "117810-1775138082439",
+      "type": "stylesheet",
+      "critical": true
+    },
+    "assets/index-DJo14jkE.css.gz": {
+      "size": 16283,
+      "hash": "16283-1775138082791",
+      "type": "other",
+      "critical": true
+    },
+    "assets/index-DUxnXqdF.js": {
+      "size": 2958,
+      "hash": "2958-1775138082441",
+      "type": "script",
+      "critical": true
+    },
+    "assets/index-DUxnXqdF.js.gz": {
+      "size": 1435,
+      "hash": "1435-1775138082791",
+      "type": "other",
+      "critical": true
+    },
+    "assets/index-qzINJXPQ.js": {
+      "size": 497223,
+      "hash": "497223-1775138082441",
+      "type": "script",
+      "critical": true
+    },
+    "assets/index-qzINJXPQ.js.gz": {
+      "size": 128111,
+      "hash": "128111-1775138082803",
+      "type": "other",
+      "critical": true
+    },
+    "assets/index.es-19OXbstD.js": {
+      "size": 151531,
+      "hash": "151531-1775138082441",
+      "type": "script",
+      "critical": true
+    },
+    "assets/index.es-19OXbstD.js.gz": {
+      "size": 51788,
+      "hash": "51788-1775138082807",
+      "type": "other",
+      "critical": true
+    },
+    "assets/input-BC4pTLKb.js": {
+      "size": 580,
+      "hash": "580-1775138082440",
+      "type": "script",
+      "critical": false
+    },
+    "assets/input-BC4pTLKb.js.gz": {
+      "size": 355,
+      "hash": "355-1775138082807",
+      "type": "other",
+      "critical": false
+    },
+    "assets/interfaces-CfeAGsOL.js": {
+      "size": 1481,
+      "hash": "1481-1775138082440",
+      "type": "script",
+      "critical": false
+    },
+    "assets/interfaces-CfeAGsOL.js.gz": {
+      "size": 703,
+      "hash": "703-1775138082807",
+      "type": "other",
+      "critical": false
+    },
+    "assets/label-CkC1JAim.js": {
+      "size": 553,
+      "hash": "553-1775138082440",
+      "type": "script",
+      "critical": false
+    },
+    "assets/label-CkC1JAim.js.gz": {
+      "size": 374,
+      "hash": "374-1775138082807",
+      "type": "other",
+      "critical": false
+    },
+    "assets/lightbulb-BMY6tGMM.js": {
+      "size": 1117,
+      "hash": "1117-1775138082440",
+      "type": "script",
+      "critical": false
+    },
+    "assets/lightbulb-BMY6tGMM.js.gz": {
+      "size": 485,
+      "hash": "485-1775138082807",
+      "type": "other",
+      "critical": false
+    },
+    "assets/map-pin-DYHHi84i.js": {
+      "size": 765,
+      "hash": "765-1775138082440",
+      "type": "script",
+      "critical": false
+    },
+    "assets/map-pin-DYHHi84i.js.gz": {
+      "size": 409,
+      "hash": "409-1775138082807",
+      "type": "other",
+      "critical": false
+    },
+    "assets/progress-DEHFgm_g.js": {
+      "size": 1899,
+      "hash": "1899-1775138082441",
+      "type": "script",
+      "critical": false
+    },
+    "assets/progress-DEHFgm_g.js.gz": {
+      "size": 947,
+      "hash": "947-1775138082807",
+      "type": "other",
+      "critical": false
+    },
+    "assets/proxy-o12ibhRw.js": {
+      "size": 111566,
+      "hash": "111566-1775138082441",
+      "type": "script",
+      "critical": false
+    },
+    "assets/proxy-o12ibhRw.js.gz": {
+      "size": 36574,
+      "hash": "36574-1775138082810",
+      "type": "other",
+      "critical": false
+    },
+    "assets/purify.es-aGzT-_H7.js": {
+      "size": 22151,
+      "hash": "22151-1775138082441",
+      "type": "script",
+      "critical": false
+    },
+    "assets/purify.es-aGzT-_H7.js.gz": {
+      "size": 8670,
+      "hash": "8670-1775138082811",
+      "type": "other",
+      "critical": false
+    },
+    "assets/search-BpsY9YF7.js": {
+      "size": 692,
+      "hash": "692-1775138082440",
+      "type": "script",
+      "critical": false
+    },
+    "assets/search-BpsY9YF7.js.gz": {
+      "size": 371,
+      "hash": "371-1775138082811",
+      "type": "other",
+      "critical": false
+    },
+    "assets/select-Bptgwew3.js": {
+      "size": 21506,
+      "hash": "21506-1775138082441",
+      "type": "script",
+      "critical": false
+    },
+    "assets/select-Bptgwew3.js.gz": {
+      "size": 7532,
+      "hash": "7532-1775138082811",
+      "type": "other",
+      "critical": false
+    },
+    "assets/settings-CpIJuuX1.js": {
+      "size": 894,
+      "hash": "894-1775138082440",
+      "type": "script",
+      "critical": false
+    },
+    "assets/settings-CpIJuuX1.js.gz": {
+      "size": 445,
+      "hash": "445-1775138082811",
+      "type": "other",
+      "critical": false
+    },
+    "assets/shield-CM9tKCDE.js": {
+      "size": 441,
+      "hash": "441-1775138082439",
+      "type": "script",
+      "critical": false
+    },
+    "assets/shield-CM9tKCDE.js.gz": {
+      "size": 327,
+      "hash": "327-1775138082812",
+      "type": "other",
+      "critical": false
+    },
+    "assets/sparkles-CReKgPQK.js": {
+      "size": 677,
+      "hash": "677-1775138082441",
+      "type": "script",
+      "critical": false
+    },
+    "assets/sparkles-CReKgPQK.js.gz": {
+      "size": 401,
+      "hash": "401-1775138082812",
+      "type": "other",
+      "critical": false
+    },
+    "assets/star-BXQGKhO6.js": {
+      "size": 641,
+      "hash": "641-1775138082440",
+      "type": "script",
+      "critical": false
+    },
+    "assets/star-BXQGKhO6.js.gz": {
+      "size": 402,
+      "hash": "402-1775138082812",
+      "type": "other",
+      "critical": false
+    },
+    "assets/tabs-CxLfeY6v.js": {
+      "size": 3252,
+      "hash": "3252-1775138082441",
+      "type": "script",
+      "critical": false
+    },
+    "assets/tabs-CxLfeY6v.js.gz": {
+      "size": 1366,
+      "hash": "1366-1775138082812",
+      "type": "other",
+      "critical": false
+    },
+    "assets/textarea-CcvQTj2T.js": {
+      "size": 635,
+      "hash": "635-1775138082440",
+      "type": "script",
+      "critical": false
+    },
+    "assets/textarea-CcvQTj2T.js.gz": {
+      "size": 383,
+      "hash": "383-1775138082812",
+      "type": "other",
+      "critical": false
+    },
+    "assets/trending-up-DAbyKzoh.js": {
+      "size": 767,
+      "hash": "767-1775138082441",
+      "type": "script",
+      "critical": false
+    },
+    "assets/trending-up-DAbyKzoh.js.gz": {
+      "size": 411,
+      "hash": "411-1775138082812",
+      "type": "other",
+      "critical": false
+    },
+    "assets/users-Cg0rdU9C.js": {
+      "size": 473,
+      "hash": "473-1775138082440",
+      "type": "script",
+      "critical": false
+    },
+    "assets/users-Cg0rdU9C.js.gz": {
+      "size": 324,
+      "hash": "324-1775138082812",
+      "type": "other",
+      "critical": false
+    },
+    "assets/x-DoHrCpYJ.js": {
+      "size": 323,
+      "hash": "323-1775138082440",
+      "type": "script",
+      "critical": false
+    },
+    "assets/x-DoHrCpYJ.js.gz": {
+      "size": 250,
+      "hash": "250-1775138082812",
+      "type": "other",
+      "critical": false
+    },
+    "assets/zap-cW4zDEev.js": {
+      "size": 431,
+      "hash": "431-1775138082441",
+      "type": "script",
+      "critical": false
+    },
+    "assets/zap-cW4zDEev.js.gz": {
+      "size": 310,
+      "hash": "310-1775138082812",
+      "type": "other",
+      "critical": false
+    }
+  },
+  "chunks": {
+    "main": "assets/index.es-19OXbstD.js"
+  },
+  "preload": [
+    "assets/index-B3UsukaD.js",
+    "assets/index-B3UsukaD.js.gz",
+    "assets/index-B8ss9CX0.js",
+    "assets/index-B8ss9CX0.js.gz",
+    "assets/index-BAOQTWXW.js",
+    "assets/index-BAOQTWXW.js.gz",
+    "assets/index-BdQq_4o_.js",
+    "assets/index-D5WIpEkH.js",
+    "assets/index-D5WIpEkH.js.gz",
+    "assets/index-DJo14jkE.css",
+    "assets/index-DJo14jkE.css.gz",
+    "assets/index-DUxnXqdF.js",
+    "assets/index-DUxnXqdF.js.gz",
+    "assets/index-qzINJXPQ.js",
+    "assets/index-qzINJXPQ.js.gz",
+    "assets/index.es-19OXbstD.js",
+    "assets/index.es-19OXbstD.js.gz"
+  ],
+  "prefetch": []
+}

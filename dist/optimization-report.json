@@ -1,0 +1,481 @@
+{
+  "timestamp": "2026-04-02T13:54:42.817Z",
+  "optimization": {
+    "filesProcessed": 78,
+    "originalSize": "3.73 MB",
+    "compressedSize": "1.07 MB",
+    "compressionRatio": "71.4%",
+    "spaceSaved": "2.66 MB"
+  },
+  "bundleAnalysis": {
+    "totalChunks": 77,
+    "chunks": [
+      {
+        "name": "TemplatesPage-CoQjsIzH.js",
+        "size": 724664,
+        "sizeFormatted": "707.68 KB",
+        "type": "chunk"
+      },
+      {
+        "name": "index-qzINJXPQ.js",
+        "size": 497223,
+        "sizeFormatted": "485.57 KB",
+        "type": "entry"
+      },
+      {
+        "name": "BarChart-BhYHw1S9.js",
+        "size": 381570,
+        "sizeFormatted": "372.63 KB",
+        "type": "chunk"
+      },
+      {
+        "name": "fileParser-DLy3I-mI.js",
+        "size": 330337,
+        "sizeFormatted": "322.59 KB",
+        "type": "chunk"
+      },
+      {
+        "name": "index-B8ss9CX0.js",
+        "size": 309049,
+        "sizeFormatted": "301.81 KB",
+        "type": "entry"
+      },
+      {
+        "name": "CareerPage-tEXDe-DU.js",
+        "size": 252846,
+        "sizeFormatted": "246.92 KB",
+        "type": "chunk"
+      },
+      {
+        "name": "analyzeResume-BxHlLUBc.js",
+        "size": 189842,
+        "sizeFormatted": "185.39 KB",
+        "type": "chunk"
+      },
+      {
+        "name": "index.es-19OXbstD.js",
+        "size": 151531,
+        "sizeFormatted": "147.98 KB",
+        "type": "entry"
+      },
+      {
+        "name": "ReportPage-CHoffY1J.js",
+        "size": 145759,
+        "sizeFormatted": "142.34 KB",
+        "type": "chunk"
+      },
+      {
+        "name": "ATSChecker-C6jmO2fw.js",
+        "size": 134628,
+        "sizeFormatted": "131.47 KB",
+        "type": "chunk"
+      },
+      {
+        "name": "proxy-o12ibhRw.js",
+        "size": 111566,
+        "sizeFormatted": "108.95 KB",
+        "type": "chunk"
+      },
+      {
+        "name": "InterviewPrepPage-BhnPVDEk.js",
+        "size": 60398,
+        "sizeFormatted": "58.98 KB",
+        "type": "chunk"
+      },
+      {
+        "name": "Index-C0RIszCn.js",
+        "size": 59135,
+        "sizeFormatted": "57.75 KB",
+        "type": "chunk"
+      },
+      {
+        "name": "InterviewSessionManager-BXZVEVnD.js",
+        "size": 56408,
+        "sizeFormatted": "55.09 KB",
+        "type": "chunk"
+      },
+      {
+        "name": "GeminiService-B5D9s-i7.js",
+        "size": 42490,
+        "sizeFormatted": "41.49 KB",
+        "type": "chunk"
+      },
+      {
+        "name": "JobAnalysisPage-XKIOfskP.js",
+        "size": 37121,
+        "sizeFormatted": "36.25 KB",
+        "type": "chunk"
+      },
+      {
+        "name": "AIServiceManager-BK7AO79B.js",
+        "size": 35316,
+        "sizeFormatted": "34.49 KB",
+        "type": "chunk"
+      },
+      {
+        "name": "ThemeToggle-Cxf-NgEQ.js",
+        "size": 24237,
+        "sizeFormatted": "23.67 KB",
+        "type": "chunk"
+      },
+      {
+        "name": "purify.es-aGzT-_H7.js",
+        "size": 22151,
+        "sizeFormatted": "21.63 KB",
+        "type": "chunk"
+      },
+      {
+        "name": "select-Bptgwew3.js",
+        "size": 21506,
+        "sizeFormatted": "21 KB",
+        "type": "chunk"
+      },
+      {
+        "name": "CareerAnalyzer-C4-OcksT.js",
+        "size": 18101,
+        "sizeFormatted": "17.68 KB",
+        "type": "chunk"
+      },
+      {
+        "name": "Combination-rc_6Qhl4.js",
+        "size": 17040,
+        "sizeFormatted": "16.64 KB",
+        "type": "chunk"
+      },
+      {
+        "name": "ATSScoreDisplay-CGdrxEf3.js",
+        "size": 16901,
+        "sizeFormatted": "16.5 KB",
+        "type": "chunk"
+      },
+      {
+        "name": "index-D5WIpEkH.js",
+        "size": 12491,
+        "sizeFormatted": "12.2 KB",
+        "type": "entry"
+      },
+      {
+        "name": "PieChart-dzMjtpsX.js",
+        "size": 11602,
+        "sizeFormatted": "11.33 KB",
+        "type": "chunk"
+      },
+      {
+        "name": "SmartJobFinder-C0HirScd.js",
+        "size": 11505,
+        "sizeFormatted": "11.24 KB",
+        "type": "chunk"
+      },
+      {
+        "name": "AnalyticsPage-SsDv3oZh.js",
+        "size": 9201,
+        "sizeFormatted": "8.99 KB",
+        "type": "chunk"
+      },
+      {
+        "name": "JobDescriptionPage-gqwaLPiW.js",
+        "size": 8996,
+        "sizeFormatted": "8.79 KB",
+        "type": "chunk"
+      },
+      {
+        "name": "ApiKeyPage-BeOY94cC.js",
+        "size": 7894,
+        "sizeFormatted": "7.71 KB",
+        "type": "chunk"
+      },
+      {
+        "name": "dialog-Dj1LwWtl.js",
+        "size": 7278,
+        "sizeFormatted": "7.11 KB",
+        "type": "chunk"
+      },
+      {
+        "name": "CartesianGrid-husf3EHg.js",
+        "size": 6781,
+        "sizeFormatted": "6.62 KB",
+        "type": "chunk"
+      },
+      {
+        "name": "FileUpload-B126oAsh.js",
+        "size": 6092,
+        "sizeFormatted": "5.95 KB",
+        "type": "chunk"
+      },
+      {
+        "name": "Layout-C4kMPZu3.js",
+        "size": 5871,
+        "sizeFormatted": "5.73 KB",
+        "type": "chunk"
+      },
+      {
+        "name": "ResumePage-BVI351G_.js",
+        "size": 5252,
+        "sizeFormatted": "5.13 KB",
+        "type": "chunk"
+      },
+      {
+        "name": "index-BAOQTWXW.js",
+        "size": 3486,
+        "sizeFormatted": "3.4 KB",
+        "type": "entry"
+      },
+      {
+        "name": "StepWizard-BgUkUvtB.js",
+        "size": 3405,
+        "sizeFormatted": "3.33 KB",
+        "type": "chunk"
+      },
+      {
+        "name": "tabs-CxLfeY6v.js",
+        "size": 3252,
+        "sizeFormatted": "3.18 KB",
+        "type": "chunk"
+      },
+      {
+        "name": "index-DUxnXqdF.js",
+        "size": 2958,
+        "sizeFormatted": "2.89 KB",
+        "type": "entry"
+      },
+      {
+        "name": "index-B3UsukaD.js",
+        "size": 2405,
+        "sizeFormatted": "2.35 KB",
+        "type": "entry"
+      },
+      {
+        "name": "progress-DEHFgm_g.js",
+        "size": 1899,
+        "sizeFormatted": "1.85 KB",
+        "type": "chunk"
+      },
+      {
+        "name": "analyticsStorage-_Xs4VJT_.js",
+        "size": 1608,
+        "sizeFormatted": "1.57 KB",
+        "type": "chunk"
+      },
+      {
+        "name": "NotFound-nj4ECRMc.js",
+        "size": 1541,
+        "sizeFormatted": "1.5 KB",
+        "type": "chunk"
+      },
+      {
+        "name": "interfaces-CfeAGsOL.js",
+        "size": 1481,
+        "sizeFormatted": "1.45 KB",
+        "type": "chunk"
+      },
+      {
+        "name": "lightbulb-BMY6tGMM.js",
+        "size": 1117,
+        "sizeFormatted": "1.09 KB",
+        "type": "chunk"
+      },
+      {
+        "name": "badge-Bc1Opl3z.js",
+        "size": 1056,
+        "sizeFormatted": "1.03 KB",
+        "type": "chunk"
+      },
+      {
+        "name": "alert-CyCSkXHL.js",
+        "size": 905,
+        "sizeFormatted": "905 B",
+        "type": "chunk"
+      },
+      {
+        "name": "brain-2VT_flB9.js",
+        "size": 903,
+        "sizeFormatted": "903 B",
+        "type": "chunk"
+      },
+      {
+        "name": "settings-CpIJuuX1.js",
+        "size": 894,
+        "sizeFormatted": "894 B",
+        "type": "chunk"
+      },
+      {
+        "name": "trending-up-DAbyKzoh.js",
+        "size": 767,
+        "sizeFormatted": "767 B",
+        "type": "chunk"
+      },
+      {
+        "name": "map-pin-DYHHi84i.js",
+        "size": 765,
+        "sizeFormatted": "765 B",
+        "type": "chunk"
+      },
+      {
+        "name": "search-BpsY9YF7.js",
+        "size": 692,
+        "sizeFormatted": "692 B",
+        "type": "chunk"
+      },
+      {
+        "name": "sparkles-CReKgPQK.js",
+        "size": 677,
+        "sizeFormatted": "677 B",
+        "type": "chunk"
+      },
+      {
+        "name": "star-BXQGKhO6.js",
+        "size": 641,
+        "sizeFormatted": "641 B",
+        "type": "chunk"
+      },
+      {
+        "name": "textarea-CcvQTj2T.js",
+        "size": 635,
+        "sizeFormatted": "635 B",
+        "type": "chunk"
+      },
+      {
+        "name": "input-BC4pTLKb.js",
+        "size": 580,
+        "sizeFormatted": "580 B",
+        "type": "chunk"
+      },
+      {
+        "name": "label-CkC1JAim.js",
+        "size": 553,
+        "sizeFormatted": "553 B",
+        "type": "chunk"
+      },
+      {
+        "name": "file-text-D6GX_DQ8.js",
+        "size": 501,
+        "sizeFormatted": "501 B",
+        "type": "chunk"
+      },
+      {
+        "name": "users-Cg0rdU9C.js",
+        "size": 473,
+        "sizeFormatted": "473 B",
+        "type": "chunk"
+      },
+      {
+        "name": "book-open-CHhuEHRA.js",
+        "size": 447,
+        "sizeFormatted": "447 B",
+        "type": "chunk"
+      },
+      {
+        "name": "shield-CM9tKCDE.js",
+        "size": 441,
+        "sizeFormatted": "441 B",
+        "type": "chunk"
+      },
+      {
+        "name": "download-CVr6gB37.js",
+        "size": 431,
+        "sizeFormatted": "431 B",
+        "type": "chunk"
+      },
+      {
+        "name": "zap-cW4zDEev.js",
+        "size": 431,
+        "sizeFormatted": "431 B",
+        "type": "chunk"
+      },
+      {
+        "name": "calendar-BpTbMAcy.js",
+        "size": 426,
+        "sizeFormatted": "426 B",
+        "type": "chunk"
+      },
+      {
+        "name": "eye-Bbz6S0mb.js",
+        "size": 420,
+        "sizeFormatted": "420 B",
+        "type": "chunk"
+      },
+      {
+        "name": "chart-column-CZEL8o3s.js",
+        "size": 419,
+        "sizeFormatted": "419 B",
+        "type": "chunk"
+      },
+      {
+        "name": "external-link-Cbcuup20.js",
+        "size": 419,
+        "sizeFormatted": "419 B",
+        "type": "chunk"
+      },
+      {
+        "name": "circle-alert-x_j4-INH.js",
+        "size": 418,
+        "sizeFormatted": "418 B",
+        "type": "chunk"
+      },
+      {
+        "name": "globe-D7LPuOIr.js",
+        "size": 411,
+        "sizeFormatted": "411 B",
+        "type": "chunk"
+      },
+      {
+        "name": "briefcase-DkjXa3Bt.js",
+        "size": 389,
+        "sizeFormatted": "389 B",
+        "type": "chunk"
+      },
+      {
+        "name": "circle-check-big-DH0vmnKB.js",
+        "size": 356,
+        "sizeFormatted": "356 B",
+        "type": "chunk"
+      },
+      {
+        "name": "clock-5mGCgyBP.js",
+        "size": 347,
+        "sizeFormatted": "347 B",
+        "type": "chunk"
+      },
+      {
+        "name": "arrow-left-CaIlKtud.js",
+        "size": 333,
+        "sizeFormatted": "333 B",
+        "type": "chunk"
+      },
+      {
+        "name": "arrow-right-hWI1_Bbi.js",
+        "size": 333,
+        "sizeFormatted": "333 B",
+        "type": "chunk"
+      },
+      {
+        "name": "filter-CRkZgVcM.js",
+        "size": 330,
+        "sizeFormatted": "330 B",
+        "type": "chunk"
+      },
+      {
+        "name": "x-DoHrCpYJ.js",
+        "size": 323,
+        "sizeFormatted": "323 B",
+        "type": "chunk"
+      },
+      {
+        "name": "chevron-down-BoHubvzT.js",
+        "size": 296,
+        "sizeFormatted": "296 B",
+        "type": "chunk"
+      },
+      {
+        "name": "index-BdQq_4o_.js",
+        "size": 64,
+        "sizeFormatted": "64 B",
+        "type": "entry"
+      }
+    ]
+  },
+  "recommendations": [
+    "Consider splitting large chunks: TemplatesPage-CoQjsIzH.js, index-qzINJXPQ.js, BarChart-BhYHw1S9.js, fileParser-DLy3I-mI.js, index-B8ss9CX0.js, CareerPage-tEXDe-DU.js",
+    "Total bundle size is large - consider lazy loading more features"
+  ]
+}
